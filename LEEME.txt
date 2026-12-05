@@ -1,0 +1,29 @@
+MI PRESUPUESTO - PROYECTO ANDROID
+
+CÓMO GENERAR EL APK SOLO CON TU TELÉFONO
+
+1. En Chrome entra a https://github.com y crea una cuenta o inicia sesión.
+2. Pulsa el + y crea un repositorio nuevo. Ponle MiPresupuestoAndroid.
+   Puedes dejarlo privado y marca Add a README si quieres.
+3. En el repositorio, usa Add file > Upload files.
+4. Sube TODOS los archivos y carpetas de este proyecto, incluyendo la carpeta
+   oculta .github. Si tu teléfono no muestra archivos ocultos, activa "mostrar
+   archivos ocultos" en el administrador de archivos o usa el ZIP y una app
+   de archivos que permita ver .github.
+5. Pulsa Commit changes.
+6. En el repositorio abre la pestaña Actions. Si no aparece el flujo, vuelve
+   a la pestaña Code y confirma que existe .github/workflows/build-apk.yml.
+7. Abre "Compilar APK Android" y espera a que termine en verde.
+8. En la ejecución completada, baja hasta Artifacts y descarga
+   MiPresupuesto-APK. Descomprime el ZIP: dentro estará app-debug.apk.
+9. Toca el APK para instalarlo. Android puede pedirte autorizar la instalación
+   desde el navegador o administrador de archivos.
+
+NOTAS
+- El APK es de depuración y sirve para instalarlo en tu propio teléfono.
+- La app guarda los datos en SQLite local en el dispositivo.
+- Los recordatorios se programan para el día 1 y/o día 2 de pago a las 9:00.
+  Android puede limitar alarmas exactas/ahorro de batería; este prototipo usa
+  alarmas repetitivas aproximadas.
+- Para evitar errores al subirlo desde móvil, conserva la estructura de carpetas.
+- Si GitHub Actions falla, abre el trabajo fallido y revisa el primer error rojo.
